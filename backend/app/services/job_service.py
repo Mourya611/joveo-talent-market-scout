@@ -119,7 +119,8 @@ class AdzunaJobService:
             "results_per_page": rpp,
             "content-type": "application/json",
         }
-        if where and where.lower() not in {"remote", "anywhere"}:
+        country_names = {"remote", "anywhere", "india", "in", "us", "usa", "united states", "uk", "gb", "united kingdom", "canada", "australia"}
+        if where and where.strip().lower() not in country_names:
             params["where"] = where
         if max_days_old and max_days_old > 0:
             params["max_days_old"] = max_days_old

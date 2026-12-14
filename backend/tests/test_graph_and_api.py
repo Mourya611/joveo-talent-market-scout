@@ -295,7 +295,7 @@ def test_llm_structured_output_retry_and_fallback_model(monkeypatch, test_settin
     assert result is not None
     assert result.is_clear is True
     assert calls == [False, False, True]  # primary, primary retry, fallback
-    assert len(errors) == 2
+    assert errors == []  # recovered cleanly via fallback model
 
 
 def test_vague_clarification_answer_and_store_preference_memory(monkeypatch, test_settings: Settings):

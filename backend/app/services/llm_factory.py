@@ -85,6 +85,7 @@ def invoke_structured_with_fallback(
             llm = build_chat_model(cfg, use_fallback=use_fb, temperature=temperature)
             if cfg.llm_provider.lower().strip() == "groq":
                 import json
+                import re
                 from langchain_core.messages import SystemMessage
 
                 if prefer_fallback:
@@ -95,19 +96,33 @@ def invoke_structured_with_fallback(
                 augmented[0] = SystemMessage(
                     content=(
                         f"{getattr(messages[0], 'content', '')}\n\n"
-                        f"Return ONLY valid JSON matching this schema (no markdown fences):\n{schema_hint}"
+                        f"Return ONLY valid JSON matching this schema (no markdown fences, no commentary):\n{schema_hint}"
                     )
                 )
-                structured_llm = llm.with_structured_output(schema, method="json_mode")
-                result = structured_llm.invoke(augmented)
+                try:
+                    structured_llm = llm.with_structured_output(schema, method="json_mode")
+                    result = structured_llm.invoke(augmented)
+                except Exception as inner_exc:
+                    # If Groq strict json_mode rejects generation (e.g. 400 json_validate_failed),
+                    # retry with plain text invoke + JSON extraction before failing over.
+                    if "json_validate_failed" in str(inner_exc) or "BadRequestError" in type(inner_exc).__name__:
+                        raw_msg = llm.invoke(augmented)
+                        raw_text = str(getattr(raw_msg, "content", raw_msg))
+                        match = re.search(r"\{[\s\S]*\}", raw_text)
+                        if not match:
+                            raise inner_exc
+                        result = schema.model_validate(json.loads(match.group(0)))
+                    else:
+                        raise
             else:
                 structured_llm = llm.with_structured_output(schema)
                 result = structured_llm.invoke(messages)
 
             if isinstance(result, schema):
-                return result, errors
+                # Recovered cleanly: do not surface transient intermediate retries as user-facing errors
+                return result, []
             if isinstance(result, dict):
-                return schema.model_validate(result), errors
+                return schema.model_validate(result), []
             errors.append(f"LLM {label} returned unexpected type {type(result).__name__}")
         except Exception as exc:
             err_msg = f"LLM structured call ({label}) failed: {type(exc).__name__}: {str(exc)[:180]}"
