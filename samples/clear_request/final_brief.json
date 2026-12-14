@@ -1,0 +1,617 @@
+{
+  "thread_id": "sample-clear-data-analyst-bangalore",
+  "generated_at": "2026-12-14T07:14:36.030314+00:00",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "demo_mode": false,
+  "summary": "The Bangalore market shows robust demand for Data Analysts with 49 relevant postings, many of which are senior\u2011level roles. Top employers such as Eurofins GSC IT DC and Smiths Detection are actively hiring, while salary transparency remains low, limiting clear compensation signals. Key technical skills like Data Visualization and SQL are frequently required.",
+  "insights": [
+    {
+      "title": "High posting volume indicates strong demand",
+      "description": "There are 49 relevant Data Analyst postings in Bangalore, including 7 posted in the last 24 hours, reflecting a high and active hiring market.",
+      "confidence": "High",
+      "supporting_postings": 49,
+      "supporting_evidence": [
+        "total_relevant = 49",
+        "posts_last_24h = 7"
+      ],
+      "calculation_or_reasoning": "Count taken directly from demand_metrics.total_relevant and recent posting buckets."
+    },
+    {
+      "title": "Senior\u2011level talent is a major focus",
+      "description": "57.1% of postings have unspecified seniority and 34.7% are senior roles, showing employers are targeting experienced analysts.",
+      "confidence": "High",
+      "supporting_postings": 49,
+      "supporting_evidence": [
+        "Senior count = 17 (34.7%)",
+        "Unspecified count = 28 (57.1%)"
+      ],
+      "calculation_or_reasoning": "Derived from seniority_distribution counts summed to total_relevant."
+    },
+    {
+      "title": "Concentration among top employers",
+      "description": "Eurofins GSC IT DC accounts for 3 postings, while Smiths Detection and Target each have 2, together representing 7 of the 49 listings.",
+      "confidence": "High",
+      "supporting_postings": 7,
+      "supporting_evidence": [
+        "Eurofins GSC IT DC: 3",
+        "Smiths Detection: 2",
+        "Target: 2"
+      ],
+      "calculation_or_reasoning": "Summed counts of the three largest employers from top_employers."
+    },
+    {
+      "title": "Limited salary transparency",
+      "description": "Only 4 postings disclose compensation (8.2% disclosure), with a median annual salary of INR 15.25\u202fL, indicating insufficient data for reliable salary benchmarking.",
+      "confidence": "Medium",
+      "supporting_postings": 4,
+      "supporting_evidence": [
+        "disclosed_count = 4",
+        "median_salary = 1525000.0"
+      ],
+      "calculation_or_reasoning": "Used compensation_metrics.disclosed_count and median_salary values."
+    },
+    {
+      "title": "Technical skill demand centers on visualization and SQL",
+      "description": "Data Visualization appears in 5 postings (10.2%) and SQL in 4 postings (8.2%), highlighting these as core competencies for candidates.",
+      "confidence": "Medium",
+      "supporting_postings": 21,
+      "supporting_evidence": [
+        "Data Visualization count = 5",
+        "SQL count = 4"
+      ],
+      "calculation_or_reasoning": "Counts taken from top_technical_skills; total postings with skills = 21."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_band": null,
+    "top_skills": [
+      "Data Visualization",
+      "SQL",
+      "Python",
+      "Power BI",
+      "ETL / Data Pipelines"
+    ],
+    "hiring_recommendations": [
+      "Emphasize transparent compensation ranges in job ads to attract candidates despite low disclosure rates",
+      "Highlight opportunities to work with leading employers such as Eurofins GSC IT DC and Smiths Detection",
+      "Promote the need for Data Visualization and SQL expertise in candidate sourcing",
+      "Consider senior\u2011level incentives to capture the high proportion of senior postings",
+      "Leverage employer branding and flexible work options to differentiate in a competitive market"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Strong posting volume and a high share of senior\u2011level roles, combined with limited salary transparency, create a competitive hiring environment."
+  },
+  "demand_metrics": {
+    "total_retrieved": 50,
+    "total_unique": 49,
+    "total_relevant": 49,
+    "posts_last_24h": 7,
+    "posts_last_7d": 12,
+    "posts_last_14d": 19,
+    "posts_last_30d_plus": 11,
+    "posts_missing_date": 0,
+    "recency_distribution": [
+      {
+        "bucket": "Last 24h",
+        "count": 7
+      },
+      {
+        "bucket": "2-7 days",
+        "count": 12
+      },
+      {
+        "bucket": "8-14 days",
+        "count": 19
+      },
+      {
+        "bucket": "15+ days",
+        "count": 11
+      },
+      {
+        "bucket": "Date missing",
+        "count": 0
+      }
+    ],
+    "top_employers": [
+      {
+        "employer": "Eurofins GSC IT DC",
+        "count": 3,
+        "share_pct": 6.1
+      },
+      {
+        "employer": "Smiths Detection",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Target",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Euromonitor",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "India\u2019s first online school",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "employer": "ascendion",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "employer": "Gururo",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "employer": "IBM",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "employer": "Kyndryl",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "employer": "Cisco",
+        "count": 1,
+        "share_pct": 2.0
+      }
+    ],
+    "seniority_distribution": [
+      {
+        "seniority": "Unspecified",
+        "count": 28,
+        "share_pct": 57.1
+      },
+      {
+        "seniority": "Senior",
+        "count": 17,
+        "share_pct": 34.7
+      },
+      {
+        "seniority": "Mid-level",
+        "count": 3,
+        "share_pct": 6.1
+      },
+      {
+        "seniority": "Lead",
+        "count": 1,
+        "share_pct": 2.0
+      }
+    ],
+    "location_distribution": [
+      {
+        "location": "Bangalore, Karnataka",
+        "count": 43,
+        "share_pct": 87.8
+      },
+      {
+        "location": "Richmond Town, Bangalore",
+        "count": 3,
+        "share_pct": 6.1
+      },
+      {
+        "location": "Indiranagar, Bangalore",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "location": "Ramakrishna Hegde Nagar, Bangalore",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "location": "Koramangala, Bangalore",
+        "count": 1,
+        "share_pct": 2.0
+      }
+    ]
+  },
+  "compensation_metrics": {
+    "currency": "INR",
+    "period": "annual",
+    "disclosed_count": 4,
+    "disclosure_rate_pct": 8.2,
+    "excluded_invalid_count": 0,
+    "other_currencies_detected": {},
+    "min_salary": 600000.0,
+    "max_salary": 2000000.0,
+    "median_salary": 1525000.0,
+    "p25_salary": 1237500.0,
+    "p75_salary": 1687500.0,
+    "middle_50_range": "INR 12.38L - INR 16.88L",
+    "normalization_assumptions": [],
+    "salary_distribution_buckets": [
+      {
+        "range": "INR 5.99L - INR 9.38L",
+        "count": 1
+      },
+      {
+        "range": "INR 9.38L - INR 12.75L",
+        "count": 0
+      },
+      {
+        "range": "INR 12.75L - INR 16.12L",
+        "count": 2
+      },
+      {
+        "range": "INR 16.12L - INR 19.50L",
+        "count": 1
+      }
+    ],
+    "salary_records": [
+      {
+        "id": "849e5c90f2ecb023",
+        "title": "Data Operation Analyst",
+        "employer": "Acme Services Private Limited",
+        "original_min": 1900000.0,
+        "original_max": 2000000.0,
+        "original_period": "annual",
+        "annual_min": 1900000.0,
+        "annual_max": 2000000.0,
+        "annual_mid": 1950000.0,
+        "currency": "INR",
+        "is_predicted": false,
+        "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "731611cef2fc8b3d",
+        "title": "Sr. Data Analyst",
+        "employer": "Time Hack Consulting",
+        "original_min": 1200000.0,
+        "original_max": 2000000.0,
+        "original_period": "annual",
+        "annual_min": 1200000.0,
+        "annual_max": 2000000.0,
+        "annual_mid": 1600000.0,
+        "currency": "INR",
+        "is_predicted": false,
+        "url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "0c0d4d4597ca0173",
+        "title": "Senior Data Analyst",
+        "employer": "Scripbox",
+        "original_min": 1100000.0,
+        "original_max": 1800000.0,
+        "original_period": "annual",
+        "annual_min": 1100000.0,
+        "annual_max": 1800000.0,
+        "annual_mid": 1450000.0,
+        "currency": "INR",
+        "is_predicted": false,
+        "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "87c272488c8da88f",
+        "title": "Business Analyst Data Analyst JobID JC0015828",
+        "employer": "WLEN WorldJobs LLP",
+        "original_min": 600000.0,
+        "original_max": 600000.0,
+        "original_period": "annual",
+        "annual_min": 600000.0,
+        "annual_max": 600000.0,
+        "annual_mid": 600000.0,
+        "currency": "INR",
+        "is_predicted": false,
+        "url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=6d1c90ef"
+      }
+    ]
+  },
+  "skills_metrics": {
+    "total_postings_analyzed": 49,
+    "total_postings_with_skills": 21,
+    "top_technical_skills": [
+      {
+        "skill": "Data Visualization",
+        "category": "technical",
+        "count": 5,
+        "percentage": 10.2
+      },
+      {
+        "skill": "SQL",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Credit Risk",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Analysis",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Analytics",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Science",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "ETL / Data Pipelines",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Power BI",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "AI",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "AI Engineering",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Apache Spark",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Application Development",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Automation",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Azure",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ],
+    "top_soft_skills": [
+      {
+        "skill": "Agile / Scrum",
+        "category": "soft",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ],
+    "all_skills": [
+      {
+        "skill": "Data Visualization",
+        "category": "technical",
+        "count": 5,
+        "percentage": 10.2
+      },
+      {
+        "skill": "SQL",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Credit Risk",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Analysis",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Analytics",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Data Science",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "ETL / Data Pipelines",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Power BI",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "AI",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "AI Engineering",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Agile / Scrum",
+        "category": "soft",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Apache Spark",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Application Development",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Automation",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Azure",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Business Intelligence",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "CRM",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Client Reporting",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "DAX",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data & Insights",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Discovery",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Enrichment",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Governance",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Management",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Quality",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Reporting",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Research",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Databricks",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "EAD",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ]
+  },
+  "run_notes": {
+    "original_request": "Role: Data Analyst | Location: Bangalore",
+    "questions_asked": [],
+    "user_answers": {},
+    "search_queries": [
+      "[in] what='Data Analyst' where='Bangalore' page=1 days=30"
+    ],
+    "search_attempts": 0,
+    "total_jobs_fetched": 50,
+    "unique_jobs_analyzed": 49,
+    "relevant_jobs_analyzed": 49,
+    "batches_processed": 2,
+    "missing_data": [
+      "Low salary transparency (8.2% disclosure rate)."
+    ],
+    "assumptions": [],
+    "errors_and_limitations": [],
+    "confidence_thresholds_rationale": "High >= 25 postings (salary >= 10); Medium >= 8 postings (salary >= 3); Low < 8 postings (directional only)."
+  }
+}

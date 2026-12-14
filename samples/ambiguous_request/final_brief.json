@@ -1,0 +1,1278 @@
+{
+  "thread_id": "sample-ambiguous-engineer-texas",
+  "generated_at": "2026-12-14T07:15:47.975532+00:00",
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "demo_mode": false,
+  "summary": "Austin\u2019s software engineer market shows robust activity with 49 relevant postings, a median salary of $146,641, and a concentration of demand in Bee Cave and at Elastic. Senior-level roles dominate and compensation is competitive, suggesting a focused but active hiring environment.",
+  "insights": [
+    {
+      "title": "Elastic dominates hiring demand",
+      "description": "Elastic accounts for 12 of the 49 relevant software engineer postings in Austin, representing 24.5% of the market, indicating a strong hiring focus.",
+      "confidence": "High",
+      "supporting_postings": 12,
+      "supporting_evidence": [
+        "Elastic (12 postings, 24.5% share)"
+      ],
+      "calculation_or_reasoning": "Count taken from top_employers list where Elastic has count 12."
+    },
+    {
+      "title": "Senior-level roles are prevalent",
+      "description": "Senior and Principal/Lead seniorities together make up 65.3% of postings, with Senior alone at 34.7% (17 postings).",
+      "confidence": "High",
+      "supporting_postings": 17,
+      "supporting_evidence": [
+        "Senior (17 postings, 34.7% share)"
+      ],
+      "calculation_or_reasoning": "Derived from seniority_distribution where Senior count is 17."
+    },
+    {
+      "title": "Bee Cave is the primary hiring hub",
+      "description": "Bee Cave, Travis County hosts 32 of the 49 postings (65.3%), making it the dominant location for software engineer roles.",
+      "confidence": "High",
+      "supporting_postings": 32,
+      "supporting_evidence": [
+        "Bee Cave, Travis County (32 postings, 65.3% share)"
+      ],
+      "calculation_or_reasoning": "Count taken from location_distribution where Bee Cave count is 32."
+    },
+    {
+      "title": "Competitive salary landscape",
+      "description": "The disclosed salaries range from $77,846 to $299,000, with a median of $146,641 and the middle 50% between $122,989 and $178,100.",
+      "confidence": "High",
+      "supporting_postings": 49,
+      "supporting_evidence": [
+        "Median salary USD 146,641",
+        "Middle 50% range USD 122,989 - USD 178,100"
+      ],
+      "calculation_or_reasoning": "Salary stats taken from compensation_metrics (median, min, max, middle_50_range)."
+    },
+    {
+      "title": "Java and Python are top technical skills",
+      "description": "Java and Python each appear in 4 of the 28 postings that list skills (8.2% each), making them the most frequently required technical competencies.",
+      "confidence": "High",
+      "supporting_postings": 4,
+      "supporting_evidence": [
+        "Java (4 postings, 8.2%)",
+        "Python (4 postings, 8.2%)"
+      ],
+      "calculation_or_reasoning": "Counts taken from top_technical_skills where Java and Python have count 4."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_band": "USD 122,989 - USD 178,100",
+    "top_skills": [
+      "Java",
+      "Python",
+      "AI",
+      "Elasticsearch",
+      "Google Cloud (GCP)",
+      "Collaboration",
+      "Communication"
+    ],
+    "hiring_recommendations": [
+      "Target Elastic and other high\u2011posting employers such as Oracle and Procore.",
+      "Focus recruitment efforts in Bee Cave where the majority of roles are located.",
+      "Offer compensation within the middle\u201150% range (USD 122,989\u2011USD 178,100) to stay competitive.",
+      "Highlight Java and Python expertise in job descriptions to match top skill demand.",
+      "Prioritize senior\u2011level candidates given the seniority distribution."
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Strong posting volume (49 relevant) but demand is concentrated among a few employers and senior roles, creating moderate competition."
+  },
+  "demand_metrics": {
+    "total_retrieved": 50,
+    "total_unique": 49,
+    "total_relevant": 49,
+    "posts_last_24h": 1,
+    "posts_last_7d": 28,
+    "posts_last_14d": 13,
+    "posts_last_30d_plus": 7,
+    "posts_missing_date": 0,
+    "recency_distribution": [
+      {
+        "bucket": "Last 24h",
+        "count": 1
+      },
+      {
+        "bucket": "2-7 days",
+        "count": 28
+      },
+      {
+        "bucket": "8-14 days",
+        "count": 13
+      },
+      {
+        "bucket": "15+ days",
+        "count": 7
+      },
+      {
+        "bucket": "Date missing",
+        "count": 0
+      }
+    ],
+    "top_employers": [
+      {
+        "employer": "Elastic",
+        "count": 12,
+        "share_pct": 24.5
+      },
+      {
+        "employer": "Oracle Corporation",
+        "count": 3,
+        "share_pct": 6.1
+      },
+      {
+        "employer": "Procore",
+        "count": 3,
+        "share_pct": 6.1
+      },
+      {
+        "employer": "IBM",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Jobot",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Housecall Pro",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "dbt Labs",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Charles Schwab",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Apex Systems",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "employer": "Emerson",
+        "count": 2,
+        "share_pct": 4.1
+      }
+    ],
+    "seniority_distribution": [
+      {
+        "seniority": "Senior",
+        "count": 17,
+        "share_pct": 34.7
+      },
+      {
+        "seniority": "Unspecified",
+        "count": 17,
+        "share_pct": 34.7
+      },
+      {
+        "seniority": "Principal / Lead",
+        "count": 15,
+        "share_pct": 30.6
+      }
+    ],
+    "location_distribution": [
+      {
+        "location": "Bee Cave, Travis County",
+        "count": 32,
+        "share_pct": 65.3
+      },
+      {
+        "location": "Austin, Travis County",
+        "count": 13,
+        "share_pct": 26.5
+      },
+      {
+        "location": "Balcones, Travis County",
+        "count": 2,
+        "share_pct": 4.1
+      },
+      {
+        "location": "Tarrytown, Travis County",
+        "count": 2,
+        "share_pct": 4.1
+      }
+    ]
+  },
+  "compensation_metrics": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_count": 49,
+    "disclosure_rate_pct": 100.0,
+    "excluded_invalid_count": 0,
+    "other_currencies_detected": {},
+    "min_salary": 77845.97,
+    "max_salary": 299000.0,
+    "median_salary": 146641.23,
+    "p25_salary": 122989.39,
+    "p75_salary": 178099.8,
+    "middle_50_range": "USD 122,989 - USD 178,100",
+    "normalization_assumptions": [
+      "44 of 49 disclosed salary record(s) were flagged by Adzuna as estimated/predicted."
+    ],
+    "salary_distribution_buckets": [
+      {
+        "range": "USD 77,694 - USD 108,277",
+        "count": 8
+      },
+      {
+        "range": "USD 108,277 - USD 138,708",
+        "count": 16
+      },
+      {
+        "range": "USD 138,708 - USD 169,138",
+        "count": 8
+      },
+      {
+        "range": "USD 169,138 - USD 199,569",
+        "count": 9
+      },
+      {
+        "range": "USD 199,569 - USD 230,000",
+        "count": 8
+      }
+    ],
+    "salary_records": [
+      {
+        "id": "b2df890dd573556c",
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "employer": "IBM",
+        "original_min": 161000.0,
+        "original_max": 299000.0,
+        "original_period": "annual",
+        "annual_min": 161000.0,
+        "annual_max": 299000.0,
+        "annual_mid": 230000.0,
+        "currency": "USD",
+        "is_predicted": false,
+        "url": "https://www.adzuna.com/land/ad/5996272974?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+      },
+      {
+        "id": "3d92c793fa83fccd",
+        "title": "Senior Principal Software Engineer, Ruby",
+        "employer": "Procore",
+        "original_min": 223762.23,
+        "original_max": 223762.23,
+        "original_period": "annual",
+        "annual_min": 223762.23,
+        "annual_max": 223762.23,
+        "annual_mid": 223762.23,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5983861164?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF"
+      },
+      {
+        "id": "e318adf8ee9bcb33",
+        "title": "Principal Software Engineer - Infrastructure Platform",
+        "employer": "Procore",
+        "original_min": 222582.08,
+        "original_max": 222582.08,
+        "original_period": "annual",
+        "annual_min": 222582.08,
+        "annual_max": 222582.08,
+        "annual_mid": 222582.08,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5983861431?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A"
+      },
+      {
+        "id": "1a83d4173b3749e0",
+        "title": "C++ Software Engineer- Global Market Maker",
+        "employer": "Oxford Knight",
+        "original_min": 219693.31,
+        "original_max": 219693.31,
+        "original_period": "annual",
+        "annual_min": 219693.31,
+        "annual_max": 219693.31,
+        "annual_mid": 219693.31,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5988076392?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=A47EFB34E7079FFAE32AF0BA36331256885018D6"
+      },
+      {
+        "id": "8436d6165bf6eeb0",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "employer": "Oracle Corporation",
+        "original_min": 215174.66,
+        "original_max": 215174.66,
+        "original_period": "annual",
+        "annual_min": 215174.66,
+        "annual_max": 215174.66,
+        "annual_mid": 215174.66,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/6000390924?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=610BFEC149054D3406B2FDDEB7682F532A717059"
+      },
+      {
+        "id": "cc3ff99017d5e51f",
+        "title": "Senior Staff Software Engineer",
+        "employer": "Housecall Pro",
+        "original_min": 204903.08,
+        "original_max": 204903.08,
+        "original_period": "annual",
+        "annual_min": 204903.08,
+        "annual_max": 204903.08,
+        "annual_mid": 204903.08,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5994772126?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E"
+      },
+      {
+        "id": "353ea5d5a2dc327c",
+        "title": "Senior Software Engineer, AI Platform",
+        "employer": "Procore",
+        "original_min": 202331.12,
+        "original_max": 202331.12,
+        "original_period": "annual",
+        "annual_min": 202331.12,
+        "annual_max": 202331.12,
+        "annual_mid": 202331.12,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5983862005?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87"
+      },
+      {
+        "id": "f17045b9d2cb3779",
+        "title": "Principal Software Engineer",
+        "employer": "Jobot",
+        "original_min": 175000.0,
+        "original_max": 225000.0,
+        "original_period": "annual",
+        "annual_min": 175000.0,
+        "annual_max": 225000.0,
+        "annual_mid": 200000.0,
+        "currency": "USD",
+        "is_predicted": false,
+        "url": "https://www.adzuna.com/land/ad/5994422570?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=63B44792F286656440A774E891C2791392ECF23C"
+      },
+      {
+        "id": "60ba768d983803b9",
+        "title": "Principal Software Engineer - Performance Tuning",
+        "employer": "Elastic",
+        "original_min": 193661.53,
+        "original_max": 193661.53,
+        "original_period": "annual",
+        "annual_min": 193661.53,
+        "annual_max": 193661.53,
+        "annual_mid": 193661.53,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502930?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=A1E9C53351C9B56FA4BD63F782B1AAED74743185"
+      },
+      {
+        "id": "a36736bbdca3e208",
+        "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
+        "employer": "Elastic",
+        "original_min": 189373.38,
+        "original_max": 189373.38,
+        "original_period": "annual",
+        "annual_min": 189373.38,
+        "annual_max": 189373.38,
+        "annual_mid": 189373.38,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502319?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=DD2824A78F59623A601DCBBF4C72ECB26CFEB662"
+      },
+      {
+        "id": "a6a5356b2a173b48",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "employer": "IBM",
+        "original_min": 131000.0,
+        "original_max": 245000.0,
+        "original_period": "annual",
+        "annual_min": 131000.0,
+        "annual_max": 245000.0,
+        "annual_mid": 188000.0,
+        "currency": "USD",
+        "is_predicted": false,
+        "url": "https://www.adzuna.com/land/ad/5996272946?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      },
+      {
+        "id": "bca4a9a4c5eaafbf",
+        "title": "Software Engineer",
+        "employer": "Coinbase",
+        "original_min": 184958.33,
+        "original_max": 184958.33,
+        "original_period": "annual",
+        "annual_min": 184958.33,
+        "annual_max": 184958.33,
+        "annual_mid": 184958.33,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5991316867?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "5780cb62c8faa256",
+        "title": "Architect Software Engineer",
+        "employer": "Housecall Pro",
+        "original_min": 178099.8,
+        "original_max": 178099.8,
+        "original_period": "annual",
+        "annual_min": 178099.8,
+        "annual_max": 178099.8,
+        "annual_mid": 178099.8,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5994772344?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16"
+      },
+      {
+        "id": "99168e3598770611",
+        "title": "Principal Software Engineer - Storage Engine",
+        "employer": "Elastic",
+        "original_min": 176047.38,
+        "original_max": 176047.38,
+        "original_period": "annual",
+        "annual_min": 176047.38,
+        "annual_max": 176047.38,
+        "annual_mid": 176047.38,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502129?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=354CB57DB135CD2BED195115F74160853AF67241"
+      },
+      {
+        "id": "e0f711723167b70f",
+        "title": "Senior Software Engineer - Storage Engine, Database Internals",
+        "employer": "Elastic",
+        "original_min": 172202.61,
+        "original_max": 172202.61,
+        "original_period": "annual",
+        "annual_min": 172202.61,
+        "annual_max": 172202.61,
+        "annual_mid": 172202.61,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502915?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=1965E74F243C9E5847C4F31B1397E8E4A77B62BD"
+      },
+      {
+        "id": "9d72d3f611f27e60",
+        "title": "Software Engineer",
+        "employer": "Sustainment",
+        "original_min": 169724.88,
+        "original_max": 169724.88,
+        "original_period": "annual",
+        "annual_min": 169724.88,
+        "annual_max": 169724.88,
+        "annual_mid": 169724.88,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5966895741?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "25f039302976714c",
+        "title": "Principal Platform Software Engineer",
+        "employer": "Oracle Corporation",
+        "original_min": 169432.31,
+        "original_max": 169432.31,
+        "original_period": "annual",
+        "annual_min": 169432.31,
+        "annual_max": 169432.31,
+        "annual_mid": 169432.31,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5989973342?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77"
+      },
+      {
+        "id": "b82bcfcf3a4151f6",
+        "title": "Principal Software Engineer - Search Infra",
+        "employer": "Elastic",
+        "original_min": 164913.6,
+        "original_max": 164913.6,
+        "original_period": "annual",
+        "annual_min": 164913.6,
+        "annual_max": 164913.6,
+        "annual_mid": 164913.6,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502432?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=143F062D15A00E37DEAE033D9EA211AF161881F6"
+      },
+      {
+        "id": "0fad715ffef0c703",
+        "title": "Senior Software Engineer - Performance Tuning",
+        "employer": "Elastic",
+        "original_min": 162679.22,
+        "original_max": 162679.22,
+        "original_period": "annual",
+        "annual_min": 162679.22,
+        "annual_max": 162679.22,
+        "annual_mid": 162679.22,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502952?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB"
+      },
+      {
+        "id": "29825ba610ebc70a",
+        "title": "Principal Software Engineer I - Platform Billing Core",
+        "employer": "Elastic",
+        "original_min": 160510.78,
+        "original_max": 160510.78,
+        "original_period": "annual",
+        "annual_min": 160510.78,
+        "annual_max": 160510.78,
+        "annual_mid": 160510.78,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502921?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=9A7F32B82F8081DB3C7555071562106C78A3BD3D"
+      },
+      {
+        "id": "c1e4d843b3e2030c",
+        "title": "Senior Software Engineer II, Cloud Security",
+        "employer": "Qualia",
+        "original_min": 158043.7,
+        "original_max": 158043.7,
+        "original_period": "annual",
+        "annual_min": 158043.7,
+        "annual_max": 158043.7,
+        "annual_mid": 158043.7,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502239?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=DE371EC2646B14B89A621D506D840C062346E524"
+      },
+      {
+        "id": "73c4d22d88b8c39d",
+        "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+        "employer": "Oracle Corporation",
+        "original_min": 153715.64,
+        "original_max": 153715.64,
+        "original_period": "annual",
+        "annual_min": 153715.64,
+        "annual_max": 153715.64,
+        "annual_mid": 153715.64,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5990067081?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=7018C095B956293E2317F2609264D3D4F4850588"
+      },
+      {
+        "id": "729efd2323227161",
+        "title": "Software Engineer",
+        "employer": "Legible Policy",
+        "original_min": 125000.0,
+        "original_max": 175000.0,
+        "original_period": "annual",
+        "annual_min": 125000.0,
+        "annual_max": 175000.0,
+        "annual_mid": 150000.0,
+        "currency": "USD",
+        "is_predicted": false,
+        "url": "https://www.adzuna.com/details/5968756436?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "60f18cb4f5061097",
+        "title": "Java Software Engineer",
+        "employer": "Charles Schwab",
+        "original_min": 147700.62,
+        "original_max": 147700.62,
+        "original_period": "annual",
+        "annual_min": 147700.62,
+        "annual_max": 147700.62,
+        "annual_mid": 147700.62,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5996234281?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F"
+      },
+      {
+        "id": "b1dbb71d504c9566",
+        "title": "Principal Software Engineer",
+        "employer": "Care.com",
+        "original_min": 146641.23,
+        "original_max": 146641.23,
+        "original_period": "annual",
+        "annual_min": 146641.23,
+        "annual_max": 146641.23,
+        "annual_mid": 146641.23,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/6001194900?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "ee4ea768075b9578",
+        "title": "Staff Software Engineer",
+        "employer": "dbt Labs",
+        "original_min": 137461.94,
+        "original_max": 137461.94,
+        "original_period": "annual",
+        "annual_min": 137461.94,
+        "annual_max": 137461.94,
+        "annual_mid": 137461.94,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5996233668?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=3DEFFA7812012CFBA687245655CD15B220ED94EE"
+      },
+      {
+        "id": "c823d25fcd9066dd",
+        "title": "Senior Software Engineer \u2013 Java & API Security",
+        "employer": "Charles Schwab",
+        "original_min": 135461.72,
+        "original_max": 135461.72,
+        "original_period": "annual",
+        "annual_min": 135461.72,
+        "annual_max": 135461.72,
+        "annual_mid": 135461.72,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5991300544?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+      },
+      {
+        "id": "386c42d29566ba90",
+        "title": "Software Engineer",
+        "employer": "Jobot",
+        "original_min": 120000.0,
+        "original_max": 150000.0,
+        "original_period": "annual",
+        "annual_min": 120000.0,
+        "annual_max": 150000.0,
+        "annual_mid": 135000.0,
+        "currency": "USD",
+        "is_predicted": false,
+        "url": "https://www.adzuna.com/land/ad/5975947797?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB"
+      },
+      {
+        "id": "af6f410f81f3cb33",
+        "title": "Software Engineer",
+        "employer": "SolarWinds",
+        "original_min": 134106.03,
+        "original_max": 134106.03,
+        "original_period": "annual",
+        "annual_min": 134106.03,
+        "annual_max": 134106.03,
+        "annual_mid": 134106.03,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5981041302?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "67b27e4a8daed919",
+        "title": "Wireless Software Engineer",
+        "employer": "Rapsys Technologies",
+        "original_min": 133212.61,
+        "original_max": 133212.61,
+        "original_period": "annual",
+        "annual_min": 133212.61,
+        "annual_max": 133212.61,
+        "annual_mid": 133212.61,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5989978241?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=C4BF270DDF0C38184876F591398B439EE3CED0D8"
+      },
+      {
+        "id": "f1f857b423eb28e7",
+        "title": "Senior Software Engineer",
+        "employer": "Renesas Electronics",
+        "original_min": 130495.59,
+        "original_max": 130495.59,
+        "original_period": "annual",
+        "annual_min": 130495.59,
+        "annual_max": 130495.59,
+        "annual_mid": 130495.59,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5978737827?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "d3167a2ed0b9a542",
+        "title": "Software Engineer",
+        "employer": "Emerson",
+        "original_min": 128320.85,
+        "original_max": 128320.85,
+        "original_period": "annual",
+        "annual_min": 128320.85,
+        "annual_max": 128320.85,
+        "annual_mid": 128320.85,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "e3f582ec6ef107bf",
+        "title": "Software Engineer",
+        "employer": "Emerson",
+        "original_min": 127908.12,
+        "original_max": 127908.12,
+        "original_period": "annual",
+        "annual_min": 127908.12,
+        "annual_max": 127908.12,
+        "annual_mid": 127908.12,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5998097841?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "b5086c26f5f4187e",
+        "title": "Senior Integration Software Engineer",
+        "employer": "Apex Systems",
+        "original_min": 126806.4,
+        "original_max": 126806.4,
+        "original_period": "annual",
+        "annual_min": 126806.4,
+        "annual_max": 126806.4,
+        "annual_mid": 126806.4,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5998555187?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF"
+      },
+      {
+        "id": "4ddc3506b65d598a",
+        "title": "Principal Software Engineer - Vector Search",
+        "employer": "Elastic",
+        "original_min": 126200.05,
+        "original_max": 126200.05,
+        "original_period": "annual",
+        "annual_min": 126200.05,
+        "annual_max": 126200.05,
+        "annual_mid": 126200.05,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502929?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=CFC48408EA3402BB00CE815EBE30832C75976575"
+      },
+      {
+        "id": "da8decfaa5872c93",
+        "title": "Software Engineer",
+        "employer": "Craftbridge Digital",
+        "original_min": 124884.27,
+        "original_max": 124884.27,
+        "original_period": "annual",
+        "annual_min": 124884.27,
+        "annual_max": 124884.27,
+        "annual_mid": 124884.27,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5992379177?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "445d8be22d7b9fb1",
+        "title": "Software Engineer",
+        "employer": "Wert Group",
+        "original_min": 122989.39,
+        "original_max": 122989.39,
+        "original_period": "annual",
+        "annual_min": 122989.39,
+        "annual_max": 122989.39,
+        "annual_mid": 122989.39,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5992379691?utm_medium=api&utm_source=6d1c90ef"
+      },
+      {
+        "id": "6d34de29fb37bf44",
+        "title": "Senior Software Engineer - Java, Google Cloud Platform",
+        "employer": "Apex Systems",
+        "original_min": 118645.02,
+        "original_max": 118645.02,
+        "original_period": "annual",
+        "annual_min": 118645.02,
+        "annual_max": 118645.02,
+        "annual_mid": 118645.02,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5998545109?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=9F93169D2C364D520E2ED1E51BEB7B9E462D46C0"
+      },
+      {
+        "id": "21128ee3e3a68ab3",
+        "title": "Senior Software Engineer - Vector Search",
+        "employer": "Elastic",
+        "original_min": 117713.63,
+        "original_max": 117713.63,
+        "original_period": "annual",
+        "annual_min": 117713.63,
+        "annual_max": 117713.63,
+        "annual_mid": 117713.63,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502878?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=4E3022AD0CD6F3F8250A8D6EFB7F10D65D6557B9"
+      },
+      {
+        "id": "1d969fd26f427966",
+        "title": "Senior Software Engineer - Query Engine, Database Internals",
+        "employer": "Elastic",
+        "original_min": 117234.92,
+        "original_max": 117234.92,
+        "original_period": "annual",
+        "annual_min": 117234.92,
+        "annual_max": 117234.92,
+        "annual_mid": 117234.92,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502454?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=99D2D7FFF21737EECED8FF5FFB35EEFB606A74C4"
+      },
+      {
+        "id": "124bbedec8538900",
+        "title": "Software Engineer",
+        "employer": "webAI",
+        "original_min": 108518.82,
+        "original_max": 108518.82,
+        "original_period": "annual",
+        "annual_min": 108518.82,
+        "annual_max": 108518.82,
+        "annual_mid": 108518.82,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5980531765?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=41BE5AE8429D2FADFF5FFF3B0A20B4A2B2F328F9"
+      },
+      {
+        "id": "b0123a4fb19d4de3",
+        "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+        "employer": "Elastic",
+        "original_min": 105850.22,
+        "original_max": 105850.22,
+        "original_period": "annual",
+        "annual_min": 105850.22,
+        "annual_max": 105850.22,
+        "annual_mid": 105850.22,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502250?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=B075FECBF172DF683EFE8580E2ABE7C930079B34"
+      },
+      {
+        "id": "832137f3c65255d5",
+        "title": "Full Stack Software Engineer - AI @ Austin, TX",
+        "employer": "VBEST Software Inc",
+        "original_min": 104948.49,
+        "original_max": 104948.49,
+        "original_period": "annual",
+        "annual_min": 104948.49,
+        "annual_max": 104948.49,
+        "annual_mid": 104948.49,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5989972318?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=0EE534083602471584BA0E3749A6D2D221F8DBAE"
+      },
+      {
+        "id": "d07133bb3e79ad75",
+        "title": "Wireless Software Engineer",
+        "employer": "SIGNin Solutions Inc.",
+        "original_min": 102684.19,
+        "original_max": 102684.19,
+        "original_period": "annual",
+        "annual_min": 102684.19,
+        "annual_max": 102684.19,
+        "annual_mid": 102684.19,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993735106?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=C32B515D653F5867B22031DD6F359542E21D593B"
+      },
+      {
+        "id": "203d91e5df1113d0",
+        "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+        "employer": "Elastic",
+        "original_min": 101979.78,
+        "original_max": 101979.78,
+        "original_period": "annual",
+        "annual_min": 101979.78,
+        "annual_max": 101979.78,
+        "annual_mid": 101979.78,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5993502328?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=4AC12E959452FCBA8D6283890BF36877E89153B7"
+      },
+      {
+        "id": "85a56b82e78b36d9",
+        "title": "Senior Software Engineer, Orchestration",
+        "employer": "dbt Labs",
+        "original_min": 98256.67,
+        "original_max": 98256.67,
+        "original_period": "annual",
+        "annual_min": 98256.67,
+        "annual_max": 98256.67,
+        "annual_mid": 98256.67,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5988225894?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=40AC158D593C42797A60AA3CA9BF05CACFA93097"
+      },
+      {
+        "id": "c2de310b96ad3ab8",
+        "title": "Wireless Software Engineer",
+        "employer": "Congensys Corp.",
+        "original_min": 96039.34,
+        "original_max": 96039.34,
+        "original_period": "annual",
+        "annual_min": 96039.34,
+        "annual_max": 96039.34,
+        "annual_mid": 96039.34,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5989975507?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E"
+      },
+      {
+        "id": "ec20c18c65d983ce",
+        "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "employer": "DataAnnotation",
+        "original_min": 84626.0,
+        "original_max": 84626.0,
+        "original_period": "annual",
+        "annual_min": 84626.0,
+        "annual_max": 84626.0,
+        "annual_mid": 84626.0,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/land/ad/5977900144?se=hIvpD4738RG9SeMPEWTmWQ&utm_medium=api&utm_source=6d1c90ef&v=7B37A4C6FD9A9EDC5C5FBCE69428BACB58131F4E"
+      },
+      {
+        "id": "c4f494c4722a9c95",
+        "title": "Software Engineer",
+        "employer": "Q2 Software",
+        "original_min": 77845.97,
+        "original_max": 77845.97,
+        "original_period": "annual",
+        "annual_min": 77845.97,
+        "annual_max": 77845.97,
+        "annual_mid": 77845.97,
+        "currency": "USD",
+        "is_predicted": true,
+        "url": "https://www.adzuna.com/details/5990880841?utm_medium=api&utm_source=6d1c90ef"
+      }
+    ]
+  },
+  "skills_metrics": {
+    "total_postings_analyzed": 49,
+    "total_postings_with_skills": 28,
+    "top_technical_skills": [
+      {
+        "skill": "Java",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "AI",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Elasticsearch",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Google Cloud (GCP)",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Machine Learning",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "TypeScript",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "API Integration",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Algorithms",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Automation Scripting",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "C++",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "CI/CD",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Creative Thinking",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Structures",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "FedRAMP",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ],
+    "top_soft_skills": [
+      {
+        "skill": "Collaboration",
+        "category": "soft",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Communication",
+        "category": "soft",
+        "count": 3,
+        "percentage": 6.1
+      },
+      {
+        "skill": "Problem Solving",
+        "category": "soft",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Agile / Scrum",
+        "category": "soft",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Wireless Communication",
+        "category": "soft",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ],
+    "all_skills": [
+      {
+        "skill": "Collaboration",
+        "category": "soft",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Java",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Python",
+        "category": "technical",
+        "count": 4,
+        "percentage": 8.2
+      },
+      {
+        "skill": "Communication",
+        "category": "soft",
+        "count": 3,
+        "percentage": 6.1
+      },
+      {
+        "skill": "AI",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Elasticsearch",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Google Cloud (GCP)",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Machine Learning",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "Problem Solving",
+        "category": "soft",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "TypeScript",
+        "category": "technical",
+        "count": 2,
+        "percentage": 4.1
+      },
+      {
+        "skill": "API Integration",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Agile / Scrum",
+        "category": "soft",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Algorithms",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Automation Scripting",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "C++",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "CI/CD",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Creative Thinking",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Data Structures",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "FedRAMP",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Full Stack",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Full-Stack",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Full-Stack Architecture",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Infrastructure",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Infrastructure Platform",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "LLMs",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Observability",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Oracle Cloud Infrastructure",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Orchestration",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Performance Tuning",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      },
+      {
+        "skill": "Protocol Stacks",
+        "category": "technical",
+        "count": 1,
+        "percentage": 2.0
+      }
+    ]
+  },
+  "run_notes": {
+    "original_request": "Role: Engineer | Location: Texas",
+    "questions_asked": [
+      "What specific discipline or specialization of 'Engineer' are you hiring for (e.g., Software Engineer, Data Engineer, Civil Engineer, Mechanical Engineer)?",
+      "For 'Texas', should we target a specific city/metro (e.g., Austin, Dallas, Houston) or search across the entire region / remote roles?",
+      "Which city or metro area in Texas should candidates be based in, or are you open to remote across Texas?"
+    ],
+    "user_answers": {
+      "What specific discipline or specialization of 'Engineer' are you hiring for (e.g., Software Engineer, Data Engineer, Civil Engineer, Mechanical Engineer)?": "Software Engineer",
+      "For 'Texas', should we target a specific city/metro (e.g., Austin, Dallas, Houston) or search across the entire region / remote roles?": "Austin, TX",
+      "Which city or metro area in Texas should candidates be based in, or are you open to remote across Texas?": "Austin, TX"
+    },
+    "search_queries": [
+      "[us] what='Software Engineer' where='Austin, TX' page=1 days=30"
+    ],
+    "search_attempts": 0,
+    "total_jobs_fetched": 50,
+    "unique_jobs_analyzed": 49,
+    "relevant_jobs_analyzed": 49,
+    "batches_processed": 2,
+    "missing_data": [],
+    "assumptions": [
+      "No seniority level was specified; leaving as null",
+      "No work mode (Remote/Hybrid/On-site) was specified; leaving as null",
+      "No currency was specified; leaving as null",
+      "44 of 49 disclosed salary record(s) were flagged by Adzuna as estimated/predicted."
+    ],
+    "errors_and_limitations": [
+      "LLM structured call (batch_fast) failed: BadRequestError: Error code: 400 - {'error': {'message': \"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'j"
+    ],
+    "confidence_thresholds_rationale": "High >= 25 postings (salary >= 10); Medium >= 8 postings (salary >= 3); Low < 8 postings (directional only)."
+  }
+}
